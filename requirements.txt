@@ -1,0 +1,5 @@
+azure-functions
+azure-storage-blob
+extract-msg
+xhtml2pdf
+beautifulsoup4
